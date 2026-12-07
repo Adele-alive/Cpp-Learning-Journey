@@ -22,6 +22,7 @@ int main(){
 	
 	if (n == 1){
 		cout << "Jolly";
+		return 0;
 	}
 	else{
 		for (int i = 1; i<= n-1; i++){
